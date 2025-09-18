@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp4.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Image
+                Source="logo.png"
+                HeightRequest="100"
+                WidthRequest="300"
+                Aspect="AspectFit"
+                />
+
+            <Label
+                Text="Zaloguj się"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1" />
+
+            <Entry
+                    x:Name="EmailEntry"
+                    Placeholder="Adres e-mail"
+                    Keyboard="Email"
+                HorizontalOptions="Center"
+                 WidthRequest="300"
+                    />
+            <Entry
+                    x:Name="PasswordEntry"
+                    Placeholder="Hasło"
+                    IsPassword="True"
+                HorizontalOptions="Center"
+                 WidthRequest="300"
+                    />
+            <Entry
+                x:Name="PasswordEntry1"
+               Placeholder="Powtorz Hasło"
+             IsPassword="True"
+            HorizontalOptions="Center"
+              WidthRequest="300"
+                />
+            <Button
+                x:Name="Logowanie"
+                Text="Zaloguj się" 
+                HorizontalOptions="Center"
+                 WidthRequest="300"
+                Clicked="Logowanie_Clicked"
+               Background="Green"
+               
+                />
+            <Button
+    x:Name="NiePamietamHasla"
+    Text="Nie pamiętasz hasła?" 
+    HorizontalOptions="Center"
+     WidthRequest="180"
+   Background="Brown"
+    />
+
+
+            <Label
+                Text=" lub logowanie przez"
+                HorizontalOptions="Center"
+             
+                />
+            <HorizontalStackLayout HorizontalOptions="Center" >
+                <Image
+                    Source="facebook.png"
+                    WidthRequest="40"
+                    HeightRequest="40"
+                    HorizontalOptions="Center"
+                    />
+                <Image
+          Source="tiktok.png"
+          WidthRequest="40"
+          HeightRequest="40"
+          HorizontalOptions="Center"
+          />
+                <Image
+          Source="google.png"
+          WidthRequest="40"
+          HeightRequest="40"
+          HorizontalOptions="Center"
+          />
+            </HorizontalStackLayout>
+            <Label
+            Text="Załóż nowe konto"
+            HorizontalOptions="Center"
+         
+            />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
